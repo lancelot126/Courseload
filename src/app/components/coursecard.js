@@ -9,10 +9,23 @@ const data = [
   }
 ];
 
-const CourseCard = () => {
+const CourseCard = (props) => {
   return (
-    <div>
-      
+    <div className = "min-h-full">
+      <div className = "bg-white mx-6 p-6 border border-black rounded-2xl">
+        <h1 className = "text-blue-500 font-bold">
+          {props.courseCode}
+        </h1>
+        <h2 className = "font-bold text-black">
+          {props.title}
+        </h2>
+        <p className = "text-black">
+          {props.description}
+        </p>
+        <p className = "text-green-400">
+          {props.creditHours} Credit Hours
+        </p>
+      </div>
     </div>
   );
 };

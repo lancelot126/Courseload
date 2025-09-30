@@ -2,24 +2,38 @@
     "courses": [
         {
             "course_tag": "CS",
-            "course_number": "1200",
-            "course_name": "Introduction to Computer Science and Software Engineering",
-            "course_description": "This course provides an introduction to software engineering concepts and techniques.",
-            "course_credits": 2
+            "course_number": "2336",
+            "course_name": "Computer Science II",
+            "course_description": "Further applications of programming techniques, introducing the fundamental concepts of data structures and algorithms. Topics include recursion, fundamental data structures (including stacks, queues, linked lists, hash tables, trees, and graphs), and algorithmic analysis. Includes comprehensive programming projects. Programming language of choice is Java. Credit cannot be received for both CS 2337 and (CS 2336 or CE 2336). Prerequisite: (CE 1337 or CS 1337) with a grade of C or better. (Same as CE 2336) (3-0) S",
+            "course_credits": 3
         },
         {
             "course_tag": "CS",
-            "course_number": "1436",
-            "course_name": "Programming Fundamentals",
-            "course_description": "This course provides an introduction to programming fundamentals.",
+            "course_number": "2340",
+            "course_name": "Computer Architecture",
+            "course_description": "This course introduces the concepts of computer architecture by going through multiple levels of abstraction, and the numbering systems and their basic computations. It focuses on the instruction-set architecture of the MIPS machine, including MIPS assembly programming, translation between MIPS and C, and between MIPS and machine code. General topics include performance calculation, processor datapath, pipelining, and memory hierarchy. Credit cannot be received for both courses, (CS 2340 or SE 2340) and (CE 4304 or EE 4304). Prerequisites: (CE 1337 or CS 1337) with a grade of C or better or equivalent and (CE 2305 or CS 2305) with a grade of C or better. (Same as SE 2340) (3-0) S",
+            "course_credits": 3
+        },
+        {
+            "course_tag": "MATH",
+            "course_number": "2418",
+            "course_name": "Linear Algebra",
+            "course_description": "Introduces and provides models for application of the concepts of vector algebra. Topics include finite dimensional vector spaces and their geometric significance; representing and solving systems of linear equations using multiple methods, including Gaussian elimination and matrix inversion; matrices; determinants; linear transformations; quadratic forms; eigenvalues and eigenvectors; and applications in science and engineering. Three lecture hours and two discussion hours a week; problem section required with MATH 2418, and will also be registered for exam section. Not all MATH/STAT courses may be counted toward various degree plans. Please consult your degree plan to determine the appropriate MATH/STAT course requirements. Prerequisite: A grade of at least a C- in either MATH 2306 or MATH 2413 or MATH 2417. (3-2) S",
             "course_credits": 4
         },
         {
-            "course_tag": "CS",
-            "course_number": "2305",
-            "course_name": "Discrete Mathematics for Computing I",
-            "course_description": "This course provides an introduction to discrete mathematics.",
-            "course_credits": 4
+            "course_tag": "PHYS",
+            "course_number": "2326",
+            "course_name": "Electromagnetism and Waves",
+            "course_description": "Continuation of PHYS 2325. Topics include electrostatics and electromagnetics, electric field and potential, electric currents, magnetic fields, laws of Coulomb, Ampere, and Faraday, Maxwell's theory of wave propagation. Two lectures per week. Students will also be registered for an exam section. An online subscription fee of up to $100 is required for this course for online homework access. Prerequisites: PHYS 2325 and (MATH 2414 or MATH 2419). Corequisite: PHYS 2126. (3-0) S",
+            "course_credits": 3
+        }, 
+        {
+            "course_tag": "PHYS",
+            "course_number": "2126",
+            "course_name": "Physics Laboratory II",
+            "course_description": "A calculus-based laboratory course to accompany PHYS 2326 or PHYS 2422. Experiments investigate electrostatics, electric circuits, magnetism, and optics. Lab fee of $30 required. Corequisite: PHYS 2326 or PHYS 2422. (0-3) S",
+            "course_credits": 1
         }
     ]
 }
